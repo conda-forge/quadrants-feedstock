@@ -1,8 +1,9 @@
-# Quadrants uses Metal 3 APIs introduced in macOS 13.
+# Quadrants requires macOS 15.0 or later since 1.6.0
+# (https://github.com/Genesis-Embodied-AI/quadrants/pull/1214).
 MACOSX_SDK_VERSION:  # [osx]
-  - "13.3"          # [osx]
+  - "15.5"          # [osx]
 c_stdlib_version:    # [osx]
-  - "13.0"          # [osx]
+  - "15.0"          # [osx]
 # Match the LLVM/Clang 22 runtime bitcode toolchain used by Quadrants.
 c_compiler_version:  # [osx]
   - "22"            # [osx]

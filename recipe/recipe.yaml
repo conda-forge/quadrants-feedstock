@@ -16,7 +16,8 @@ source:
       - patches/0001-guard-disabled-amdgpu-includes.patch
       # Use conda-forge dependencies and shared LLVM instead of bundled/static copies.
       - patches/0002-use-system-dependencies.patch
-      # Remove once upstream's requires-python allows Python 3.15 and newer.
+      # Remove once a release includes https://github.com/Genesis-Embodied-AI/quadrants/pull/999
+      # (requires-python <3.16); the patch stops applying then.
       - patches/0003-allow-newer-python.patch
   # Submodules without packages on every target platform are supplied as
   # separate immutable sources. The remaining submodules are conda packages.
