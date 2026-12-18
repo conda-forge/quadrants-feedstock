@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: quadrants
-  version: "1.5.0"
+  version: "1.6.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   - url: https://github.com/Genesis-Embodied-AI/quadrants/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 52f3cdd0d6ec51b7f637d2bd3ab1462a3f608280b5b709ebc7ac5b35857e6216
+    sha256: 96b818b51f0aa18caec13d4b32ca0fbc512e5bf7d3721f3c5c64001b33053a0b
     patches:
       # Remove once upstream guards AMDGPU runtime headers when QD_WITH_AMDGPU is disabled.
       - patches/0001-guard-disabled-amdgpu-includes.patch
